@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Creative Verse</title>
+  <link rel="icon" href="img/favicon.ico" type="image/x-icon" />
+  <meta name="description" content="Creative Verse: desarrollo web, branding, logos, publicidad y marketing digital para microemprendimientos y pymes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Creative Verse inicio">
+        <img src="img/logo.png" alt="Logo Creative Verse" class="logo" />
+        <span>Creative Verse</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#reseñas">Reseñas</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Desarrollo web · Branding · Marketing</p>
+          <h1 id="hero-title">Tu marca también puede verse bien en la web.</h1>
+          <p>Desarrollo, branding y redes pensadas para lo que importa: que te elijan. Creamos experiencias visuales que venden, sin perder la esencia.</p>
+
+          <div class="hero-chips">
+            <span class="hero-chip">Desarrollo Web</span>
+            <span class="hero-chip">E-commerce</span>
+            <span class="hero-chip">Branding & Logos</span>
+            <span class="hero-chip">Marketing Digital</span>
+            <span class="hero-chip">Integración API</span>
+          </div>
+
+          <a class="btn cta" href="#contacto">Dale, quiero arrancar</a>
+        </div>
+
+        <div class="hero-media">
+          <div class="mock-screen">
+            <img src="img/programming-background-concept.jpg" alt="Trabajo en código y diseño" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Productos (servicios empaquetados) -->
+    <section id="productos" class="section" aria-labelledby="productos-title">
+      <div class="container">
+        <h2 id="productos-title">Productos</h2>
+        <p class="section-lead">Paquetes claros para empezar ya. Escalables y pensados para tu negocio.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Starter Brand</h3>
+            <ul>
+              <li>Logo + paleta + tipografías</li>
+              <li>Kit de piezas para redes</li>
+              <li>Asesoramiento de marca</li>
+            </ul>
+            <a href="#contacto" class="btn">Más info…</a>
+          </article>
+
+          <article class="card">
+            <h3>Web Pro</h3>
+            <ul>
+              <li>Sitio responsive 5 secciones</li>
+              <li>Integración API básica</li>
+              <li>Optimización performance</li>
+            </ul>
+            <a href="#contacto" class="btn">Más info…</a>
+          </article>
+
+          <article class="card">
+            <h3>E-commerce</h3>
+            <ul>
+              <li>Carrito + checkout simulado</li>
+              <li>Catálogo administrable*</li>
+              <li>Guía de contenido</li>
+            </ul>
+            <small class="note">* Backend se integra en la siguiente etapa del TP.</small>
+            <a href="#contacto" class="btn">Más info…</a>
+          </article>
+
+          <article class="card">
+            <h3>Social Boost</h3>
+            <ul>
+              <li>Campañas y pauta en redes</li>
+              <li>Calendario de contenidos</li>
+              <li>Reportes de rendimiento</li>
+            </ul>
+            <a href="#contacto" class="btn">Más info…</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reseñas -->
+    <section id="reseñas" class="section alt" aria-labelledby="reseñas-title">
+      <div class="container">
+        <h2 id="reseñas-title">Reseñas</h2>
+        <div class="reviews-grid">
+          <figure class="review">
+            <blockquote>“Pasamos de cero a una identidad clara. El logo y la estética nos ordenaron todo.”</blockquote>
+            <figcaption>— Vale, emprendedora</figcaption>
+          </figure>
+
+          <figure class="review">
+            <blockquote>“La web carga rápido y se ve perfecta en el celu. Notamos más consultas.”</blockquote>
+            <figcaption>— Nico, servicio técnico</figcaption>
+          </figure>
+
+          <figure class="review">
+            <blockquote>“Las campañas en redes por fin tuvieron sentido. Menos gasto, más ventas.”</blockquote>
+            <figcaption>— Daiana, tienda online</figcaption>
+          </figure>
+
+          <figure class="review">
+            <blockquote>“Nos guiaron con el tono de la marca y ahora todo se ve coherente.”</blockquote>
+            <figcaption>— Leo, estudio contable</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section alt" aria-labelledby="contacto-title">
+      <div class="container">
+        <h2 id="contacto-title">Contacto</h2>
+        <p>Escribime y coordinamos para entender tu idea.</p>
+        <form class="contact-form" action="https://formspree.io/f/YOURLIVEFORMID" method="POST">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre" />
+
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="_replyto" type="email" required placeholder="tu@email.com" />
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Contame tu proyecto..."></textarea>
+
+          <button type="submit" class="btn cta">Enviar</button>
+          <p class="privacy">Al enviar aceptás nuestra <a href="#!" aria-label="Ver política de privacidad">política de privacidad</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="img/logo.png" alt="Logo Creative Verse" />
+        <span>Creative Verse</span>
+      </div>
+
+      <ul class="footer-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#reseñas">Reseñas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+
+      <p class="copyright">© <span id="year"></span> Creative Verse. Todos los derechos reservados.</p>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>

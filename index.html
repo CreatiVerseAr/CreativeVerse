@@ -6,6 +6,7 @@
   <title>Creative Verse</title>
   <link rel="icon" href="img/favicon.ico" type="image/x-icon" />
   <meta name="description" content="Creative Verse: desarrollo web, branding, logos, publicidad y marketing digital para microemprendimientos y pymes." />
+  
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
@@ -19,19 +20,26 @@
         <img src="img/logo.png" alt="Logo Creative Verse" class="logo" />
         <span>Creative Verse</span>
       </a>
+
       <nav aria-label="Navegación principal">
         <ul class="nav-list">
           <li><a href="#inicio">Inicio</a></li>
           <li><a href="#productos">Productos</a></li>
+          <li><a href="#catalogo">Tienda</a></li>
           <li><a href="#reseñas">Reseñas</a></li>
           <li><a href="#contacto">Contacto</a></li>
+
+          <!-- icono carrito -->
+          <li>
+            <a href="#carrito" class="carrito-link">🛒 <span id="carrito-count">0</span></a>
+          </li>
         </ul>
       </nav>
     </div>
   </header>
 
+  <!-- hero -->
   <main id="inicio">
-    <!-- Hero -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-copy">
@@ -52,17 +60,19 @@
 
         <div class="hero-media">
           <div class="mock-screen">
-            <img src="img/programming-background-concept.jpg" alt="Trabajo en código y diseño" loading="lazy" />
+            <img src="img/programming-background-concept.jpg"
+                 alt="Trabajo en código y diseño" loading="lazy" />
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Productos (servicios empaquetados) -->
+    <!-- productos servicios -->
     <section id="productos" class="section" aria-labelledby="productos-title">
       <div class="container">
         <h2 id="productos-title">Productos</h2>
         <p class="section-lead">Paquetes claros para empezar ya. Escalables y pensados para tu negocio.</p>
+
         <div class="cards">
           <article class="card">
             <h3>Starter Brand</h3>
@@ -91,7 +101,7 @@
               <li>Catálogo administrable*</li>
               <li>Guía de contenido</li>
             </ul>
-            <small class="note">* Backend se integra en la siguiente etapa del TP.</small>
+            <small class="note">* </small>
             <a href="#contacto" class="btn">Más info…</a>
           </article>
 
@@ -108,10 +118,21 @@
       </div>
     </section>
 
-    <!-- Reseñas -->
+    <!-- tienda -->
+    <section id="catalogo" class="section" aria-labelledby="catalogo-title">
+      <div class="container">
+        <h2 id="catalogo-title">Tienda</h2>
+        <p class="section-lead">productos cargados automaticamente desde API REST</p>
+
+        <div id="catalogo-grid" class="catalogo-grid"></div>
+      </div>
+    </section>
+
+    <!-- reseñas -->
     <section id="reseñas" class="section alt" aria-labelledby="reseñas-title">
       <div class="container">
         <h2 id="reseñas-title">Reseñas</h2>
+
         <div class="reviews-grid">
           <figure class="review">
             <blockquote>“Pasamos de cero a una identidad clara. El logo y la estética nos ordenaron todo.”</blockquote>
@@ -136,28 +157,48 @@
       </div>
     </section>
 
-    <!-- Contacto -->
+    <!-- carrito dinamico -->
+    <section id="carrito" class="section alt" aria-labelledby="carrito-title">
+      <div class="container">
+        <h2 id="carrito-title">Carrito</h2>
+        <p class="section-lead">Tu lista de compras</p>
+
+        <div id="carrito-lista"></div>
+
+        <div id="carrito-total" class="carrito-total">
+          Total: $0
+        </div>
+      </div>
+    </section>
+
+    <!-- contacto -->
     <section id="contacto" class="section alt" aria-labelledby="contacto-title">
       <div class="container">
         <h2 id="contacto-title">Contacto</h2>
         <p>Escribime y coordinamos para entender tu idea.</p>
-        <form class="contact-form" action="https://formspree.io/f/YOURLIVEFORMID" method="POST">
+
+        <form class="contact-form" action="https://formspree.io/f/mqarowng" method="POST">
           <label for="nombre">Nombre</label>
           <input id="nombre" name="nombre" type="text" required placeholder="Tu nombre" />
 
-          <label for="email">Correo electrónico</label>
+          <label for="email">Correo electronico</label>
           <input id="email" name="_replyto" type="email" required placeholder="tu@email.com" />
 
           <label for="mensaje">Mensaje</label>
           <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Contame tu proyecto..."></textarea>
 
           <button type="submit" class="btn cta">Enviar</button>
-          <p class="privacy">Al enviar aceptás nuestra <a href="#!" aria-label="Ver política de privacidad">política de privacidad</a>.</p>
+          <p id="form-msg" class="form-msg" aria-live="polite"></p>
+
+          <p class="privacy">Al enviar aceptas nuestra
+            <a href="#!" aria-label="Ver política de privacidad">politica de privacidad</a>.
+          </p>
         </form>
       </div>
     </section>
   </main>
 
+  <!-- footer -->
   <footer>
     <div class="container footer-inner">
       <div class="footer-brand">
@@ -168,15 +209,21 @@
       <ul class="footer-links">
         <li><a href="#inicio">Inicio</a></li>
         <li><a href="#productos">Productos</a></li>
+        <li><a href="#catalogo">Tienda</a></li>
         <li><a href="#reseñas">Reseñas</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
 
       <p class="copyright">© <span id="year"></span> Creative Verse. Todos los derechos reservados.</p>
     </div>
+
     <script>
       document.getElementById('year').textContent = new Date().getFullYear();
     </script>
+
+    <!-- Archivo JS del carrito + API -->
+    <script src="script.js"></script>
   </footer>
+
 </body>
 </html>

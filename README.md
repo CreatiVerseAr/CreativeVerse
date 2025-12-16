@@ -100,6 +100,60 @@ El diseño combina **sombra suave**, **bordes redondeados** y **efectos de hover
 - **Media Queries** — adaptacion a distintos tamaños de pantalla  
 - **Favicon y optimizacion de recursos**  
 ---
+## 🛒 Tienda dinamica (API + JavaScript)
+
+Incluye una seccion de Tienda desarrollada con JS, que consume datos desde una API REST publica utilizando fetch().
+
+Los productos se cargan de forma dinamica en el DOM, generando tarjetas que muestran:
+
+- Imagen del producto
+
+- Nombre
+
+- Precio
+
+Botón para agregar al carrito
+
+Esta sección simula el funcionamiento real de un e-commerce, permitiendo demostrar el uso de JS y APIs sin necesidad de un backend propio.
+
+## 🧠 Carrito de compras dinámico
+
+El sitio cuenta con un carrito de compras funcional, implementado completamente con Js, que permite:
+
+- Agregar productos desde la tienda
+
+- Aumentar y disminuir cantidades
+
+- Eliminar productos del carrito
+
+- Calcular el total de la compra en tiempo real
+
+- Mostrar un contador dinámico de productos en la barra de navegacion
+
+## 💾 Persistencia con LocalStorage
+
+El estado del carrito se guarda en localStorage, lo que permite:
+
+Que los productos no se pierdan al recargar la página
+
+Mantener el carrito activo incluso al cerrar y volver a abrir el sitio
+
+Esto reproduce el comportamiento tipico de un e-commerce real.
+
+## 🧪 Manipulacion del DOM y validaciones
+
+Se utilizo Js para:
+
+Renderizar dinamicamente productos y el carrito
+
+Escuchar eventos del usuario (agregar, quitar, eliminar productos)
+
+Actualizar totales y contadores en tiempo real
+
+Mostrar mensajes cuando el carrito esta vacio
+
+El formulario de contacto utiliza validaciones basicas de HTML (required, tipo email) y esta conectado a Formspree, permitiendo recibir consultas por correo electrónico sin necesidad de backend.
+
 
 ## 🚀 Resultado
 El sitio logra comunicar la esencia de **Creative Verse**:  
